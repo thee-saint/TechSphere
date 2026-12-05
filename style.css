@@ -1,0 +1,293 @@
+/* GENERAL SETTINGS */
+/* Controls the default appearance of the entire website */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+/* Styles the website logo and navigation links */
+
+header {
+    background-color: #1e293b;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+#themeBtn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* HOME SECTION */
+/* Creates the main introduction area */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #0f172a, #164e63);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #0284c7;
+    color: white;
+}
+
+
+/* TECHNOLOGY TOPICS SECTION */
+/* Controls the appearance of the topic cards */
+
+#topics {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+#topics h2,
+#about h2,
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.section-description {
+    margin-bottom: 25px;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    margin-bottom: 35px;
+    border: 1px solid #38bdf8;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.topics-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.topic-card {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.topic-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.topic-card:hover {
+    transform: translateY(-8px);
+    background-color: #334155;
+}
+
+
+/* ABOUT SECTION */
+/* Presents information about the website */
+
+#about {
+    background-color: #1e293b;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+
+/* CONTACT SECTION */
+/* Styles the contact form */
+
+#contact {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#contactForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contactForm button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background-color: #0284c7;
+    color: white;
+}
+
+#formResponse {
+    color: #38bdf8;
+}
+
+
+/* FOOTER */
+/* Styles the bottom section of the website */
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* LIGHT MODE */
+/* These styles will be activated by JavaScript */
+
+.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+.light-mode header,
+.light-mode #about,
+.light-mode footer,
+.light-mode .topic-card {
+    background-color: #e2e8f0;
+}
+
+.light-mode nav ul li a {
+    color: #0f172a;
+}
+
+.light-mode .hero {
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+}
+
+.light-mode .hero p {
+    color: #0f172a;
+}
+
+.light-mode .topic-card:hover {
+    background-color: #cbd5e1;
+}
+
+
+/* RESPONSIVE DESIGN */
+/* Adjusts the website for smaller screens */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .topics-container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechSphere | Explore Technology</title>
+
+    <!-- Links the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SECTION 1: Navigation bar helps visitors move around the website -->
+    <header>
+        <nav>
+            <h2 class="logo">TechSphere</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#topics">Topics</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn">Light Mode</button>
+        </nav>
+    </header>
+
+
+    <!-- SECTION 2: Home section introduces the purpose of the website -->
+    <section id="home" class="hero">
+
+        <h1>Explore the World of Technology</h1>
+
+        <p>
+            Discover how technology is changing our world.
+            From artificial intelligence to computer hardware
+            and cybersecurity, explore the innovations shaping
+            our future.
+        </p>
+
+        <a href="#topics" class="explore-btn">Explore Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 3: Topics section displays different areas of technology -->
+    <section id="topics">
+
+        <h2>Explore Technology Topics</h2>
+
+        <p class="section-description">
+            Learn about some of the most interesting areas
+            of modern technology.
+        </p>
+
+        <!-- Search input allows visitors to find specific topics -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search technology topics..."
+        >
+
+        <div class="topics-container">
+
+            <div class="topic-card">
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Artificial Intelligence enables machines
+                    to perform tasks that normally require
+                    human intelligence.
+                </p>
+            </div>
+
+            <div class="topic-card">
+                <h3>Computer Hardware</h3>
+                <p>
+                    Computer hardware includes physical
+                    components such as processors, RAM,
+                    storage devices and graphics cards.
+                </p>
+            </div>
+
+            <div class="topic-card">
+                <h3>Cybersecurity</h3>
+                <p>
+                    Cybersecurity protects computers,
+                    networks and information from digital
+                    attacks and unauthorized access.
+                </p>
+            </div>
+
+            <div class="topic-card">
+                <h3>Future Technology</h3>
+                <p>
+                    Discover innovations such as robotics,
+                    virtual reality and other emerging
+                    technologies.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 4: About section explains the purpose of TechSphere -->
+    <section id="about">
+
+        <h2>About TechSphere</h2>
+
+        <p>
+            TechSphere is a technology information website
+            created to share knowledge about modern technology.
+            It introduces visitors to important technological
+            developments and explains how they influence
+            everyday life.
+        </p>
+
+    </section>
+
+
+    <!-- SECTION 5: Contact section allows visitors to send a message -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Write your message"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="formResponse"></p>
+
+    </section>
+
+
+    <!-- Footer displays copyright information -->
+    <footer>
+        <p>&copy; 2026 TechSphere. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- Connects the external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
